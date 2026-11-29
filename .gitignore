@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+
+# macOS & IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Go build & test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+bin/
+dist/
